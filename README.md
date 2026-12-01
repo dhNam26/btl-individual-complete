@@ -68,6 +68,13 @@ python -m demo.gui
 ```
 Supports **Tic-Tac-Toe 3×3**, **Gomoku 9×9 (5-in-a-row)**, and **Xiangqi 9×10 (Cờ Tướng)** with live display of nodes visited, Alpha-Beta cutoffs, runtime, and Root `(W, N, W/N, UCT)` tables.
 
+### 2b. Dedicated Tic-Tac-Toe 3×3 & 9×9 (5-in-a-Row) GUIs (uses the exact `src/` algorithms)
+```bash
+python -m demo.tictactoe_gui       # 3x3 Tic-Tac-Toe
+python -m demo.tictactoe_9x9_gui   # 9x9 Tic-Tac-Toe / Gomoku (5-in-a-row)
+```
+Human vs AI, AI vs Human, AI vs AI, or Human vs Human; pick Minimax / Alpha-Beta / Alpha-Beta+TT / MCTS-UCT / UCB1-Tuned / PUCT separately for X and O; per-cell analysis overlay (minimax value `v` or MCTS `N`, `W/N`), last-move highlight, winning 5-in-a-row line, undo, and score tally.
+
 ### 3. Run Interactive CLI Demos
 ```bash
 # Play 3x3 Tic-Tac-Toe vs MCTS-UCT
